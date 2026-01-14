@@ -1,0 +1,15 @@
+* SPICE Model Library for BLD Circuit Analysis
+* Generic 65nm-like MOSFET models for simulation validation
+
+* NMOS Model (generic 65nm-like parameters)
+.MODEL NMOS NMOS LEVEL=1 VTO=0.4 KP=200U GAMMA=0.4 PHI=0.65
++ LAMBDA=0.04 CBD=10F CBS=10F PB=0.8 CGSO=0.6N CGDO=0.6N
++ CGBO=1E-12 TOX=1.4N
+
+* PMOS Model (generic 65nm-like parameters)
+.MODEL PMOS PMOS LEVEL=1 VTO=-0.4 KP=100U GAMMA=0.4 PHI=0.65
++ LAMBDA=0.04 CBD=10F CBS=10F PB=0.8 CGSO=0.6N CGDO=0.6N
++ CGBO=1E-12 TOX=1.4N
+
+* Note: These are simplified Level 1 models for BLD validation.
+* Real designs would use BSIM3/BSIM4 models from foundry PDK.
